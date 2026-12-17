@@ -25,8 +25,11 @@ nav{font-size:.95rem;font-weight:600;color:#cecece;gap:2.25rem}
 nav a:hover,footer a:not(.brand):hover,summary:hover{color:var(--orange)}
 .primary,.secondary,.choices button{font-weight:750;justify-content:center;letter-spacing:-.02em;border-radius:7px;gap:.7rem;transition:background-color .18s,border-color .18s}
 .secondary,.choices button{padding:.55rem 1.1rem;font-size:.94rem;border:1px solid #424242;background:#1b1b1b}
-.secondary{margin-left:auto}
+.top-actions{display:flex;align-items:center;gap:.75rem;margin-left:auto;white-space:nowrap}
 .secondary svg{color:var(--orange);width:1.05rem}
+.coffee{color:var(--orange);border-color:#99590d;background:#271a0b}
+.coffee svg{width:1.25rem}
+.secondary.coffee:hover{background:#402609;border-color:var(--orange)}
 .primary{background:var(--orange);color:#090909;width:fit-content;padding:1rem 1.65rem;font-size:1.08rem;margin-top:2rem;box-shadow:0 3px 20px #ff8c0010}
 .primary:hover{background:#ffab40}
 .secondary:hover,.choices button:hover{background:#292929;border-color:#808080}
@@ -140,7 +143,13 @@ footer a:last-child{margin-left:auto}
   .demo{grid-template-columns:.85fr 1.35fr;gap:3%}
   .marks button{gap:.35rem}
 }
+@media(max-width:1060px){
+  .top{gap:1.5rem}
+  nav{gap:1.25rem}
+}
 @media(max-width:960px){
+  .top{flex-wrap:wrap;gap:.9rem;padding:1rem 0 0}
+  nav{width:100%;order:3;gap:1rem;justify-content:space-between;font-size:.9rem;border-top:1px solid var(--edge);padding-block:.65rem}
   .hero:before{background-size:75% auto;background-position:136% center;mask-image:linear-gradient(90deg,transparent 37%,#000 62%),linear-gradient(180deg,transparent 5%,black 20%,black 80%,transparent)}
   h1{font-size:7.65vw}
   .pitch>p:nth-of-type(2){font-size:1rem}
@@ -152,13 +161,9 @@ footer a:last-child{margin-left:auto}
   .grid{grid-template-columns:1fr 1fr}
   .story,.setup{gap:2.5rem}
   .eyebrow{font-size:.77rem}
-  .top{gap:2rem}
-  nav{gap:1.35rem}
 }
 @media(max-width:760px){
-  .top{flex-wrap:wrap;gap:.9rem;padding:1rem 0 0}
   .brand{font-size:1.65rem}
-  nav{width:100%;order:3;gap:1rem;justify-content:space-between;font-size:.9rem;border-top:1px solid var(--edge);padding-block:.65rem}
   .reel-bar{flex-wrap:wrap;gap:.55rem;margin-bottom:.65rem}
   .reel-bar p{order:3;width:100%}
   .rail-controls{gap:.35rem}
@@ -187,6 +192,13 @@ footer a:last-child{margin-left:auto}
   footer .wrap{flex-wrap:wrap;gap:1rem}
 }
 @media(max-width:560px){
+  .top{gap:.3rem .5rem;justify-content:space-between}
+  .top:after{content:"";flex-basis:100%;order:2}
+  .top-actions,nav{display:contents}
+  .coffee{margin-left:auto}
+  nav a,.download{order:3;padding:.7rem 0;font-size:.875rem}
+  .download{color:var(--orange);background:none;border:0}
+  .download svg{display:none}
   .grid{grid-template-columns:1fr}
   .grid svg{float:left;margin:0 .7rem 0 0;width:1.45rem;height:1.45rem}
   .marks{gap:.3rem}
@@ -199,6 +211,8 @@ footer a:last-child{margin-left:auto}
   footer .wrap{font-size:.75rem}
 }
 @media(max-width:370px){
+  .top{width:94%}
+  .coffee{padding-inline:.45rem}
   .brand{font-size:1.48rem}
   .primary{padding-inline:.5rem}
   .choices button{padding-inline:.75rem}
