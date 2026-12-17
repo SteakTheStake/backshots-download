@@ -9,8 +9,8 @@
   <link rel="icon" href="assets/logo.svg">
   <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/den.webp" as="image">
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/ui.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=b18eeccdaa9d6ca2fdbf421e871083f824e30602792ab29d78a2a1ef1e095afe">
+  <script src="assets/ui.js?v=9c0ccdfa537d1036c03ed3aa20287565139670fa51a9975bea1ac68d00bf2463" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -21,9 +21,9 @@
     <div class="wrap top">
       <a class="brand" aria-label="Backshots" href="#home">Back<span>shots</span></a>
       <nav aria-label="Main">
-        <a href="#features">Features</a><a href="#story">The story</a><a href="#setup">Setup</a>
+        <a href="#clips">Clips</a><a href="#features">Features</a><a href="#story">The story</a><a href="#setup">Setup</a>
       </nav>
-      <a class="secondary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download</a>
+      <a class="secondary" href="Backshots%20Setup.exe?v=c1091646a0971d946aaa01dd71a484eef64ffbb8224f30692b6883702e768b53" download><svg><use href="#windows"/></svg>Download</a>
     </div>
   </header>
 <main>
@@ -32,7 +32,7 @@
     <p class="eyebrow"><svg><use href="#windows"/></svg>Gameplay recorder for Windows</p>
     <h1>Never miss the<br><em>money shot.</em></h1>
     <p>Hit <kbd>F8</kbd> to save the last 30 seconds of gameplay. Trim the evidence, fix the audio and send the clip to your friends.</p>
-    <a class="primary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download for Windows</a>
+    <a class="primary" href="Backshots%20Setup.exe?v=c1091646a0971d946aaa01dd71a484eef64ffbb8224f30692b6883702e768b53" download><svg><use href="#windows"/></svg>Download for Windows</a>
     <p class="meta">v0.8.0 &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; 2.38 MB installer</p>
   </div></div>
 </section>
@@ -44,6 +44,75 @@
     <div class="choices"><button>Yes, easily</button><button>No, it’s a laptop</button></div>
   </div>
 </aside>
+
+<section class="reels" id="clips" aria-labelledby="reel-title">
+  <div class="wrap reel-bar">
+    <h2 id="reel-title"><em>Hot</em> clips</h2>
+    <p>8 animated previews &nbsp;·&nbsp; 8 games</p>
+    <div class="rail-controls" hidden>
+      <button type="button" class="rail-back" aria-label="Previous clip"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></svg></button>
+      <button type="button" class="rail-toggle" aria-label="Pause scrolling"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+      <button type="button" class="rail-next" aria-label="Next clip"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+    </div>
+  </div>
+  <div class="rail"><div class="clip-set"><a class="clip" href="assets/pump.mp4" aria-label="Play Double Pump Action, Fortnite, 6 seconds">
+    <span class="poster"><img src="assets/pump.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT6S">0:06</time>
+    </span>
+    <strong>Double Pump Action</strong><span class="game">Fortnite</span>
+  </a>
+<a class="clip" href="assets/tank.mp4" aria-label="Play Just the Tip, Battlefield 6, 7 seconds">
+    <span class="poster"><img src="assets/tank.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT7S">0:07</time>
+    </span>
+    <strong>Just the Tip</strong><span class="game">Battlefield 6</span>
+  </a>
+<a class="clip" href="assets/goal.mp4" aria-label="Play Two Balls, One Goal, Rocket League, 6 seconds">
+    <span class="poster"><img src="assets/goal.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT6S">0:06</time>
+    </span>
+    <strong>Two Balls, One Goal</strong><span class="game">Rocket League</span>
+  </a>
+<a class="clip" href="assets/bush.mp4" aria-label="Play Getting Busy in the Bush, League of Legends, 8 seconds">
+    <span class="poster"><img src="assets/bush.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT8S">0:08</time>
+    </span>
+    <strong>Getting Busy in the Bush</strong><span class="game">League of Legends</span>
+  </a>
+<a class="clip" href="assets/door.mp4" aria-label="Play Backdoor Entry, Rainbow Six Siege, 7 seconds">
+    <span class="poster"><img src="assets/door.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT7S">0:07</time>
+    </span>
+    <strong>Backdoor Entry</strong><span class="game">Rainbow Six Siege</span>
+  </a>
+<a class="clip" href="assets/cash.mp4" aria-label="Play Premature Cashout, THE FINALS, 6 seconds">
+    <span class="poster"><img src="assets/cash.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT6S">0:06</time>
+    </span>
+    <strong>Premature Cashout</strong><span class="game">THE FINALS</span>
+  </a>
+<a class="clip" href="assets/wood.mp4" aria-label="Play Morning Wood, Minecraft, 8 seconds">
+    <span class="poster"><img src="assets/wood.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT8S">0:08</time>
+    </span>
+    <strong>Morning Wood</strong><span class="game">Minecraft</span>
+  </a>
+<a class="clip" href="assets/smoke.mp4" aria-label="Play Smokes With Benefits, Counter-Strike 2, 7 seconds">
+    <span class="poster"><img src="assets/smoke.webp" width="512" height="288" loading="lazy" alt="">
+      <span class="play-icon" aria-hidden="true"></span><time datetime="PT7S">0:07</time>
+    </span>
+    <strong>Smokes With Benefits</strong><span class="game">Counter-Strike 2</span>
+  </a></div></div>
+  <p class="wrap capacity"><b>How many can you fit?</b> The default 50 GB holds about 500 clips at 100 MB each.</p>
+</section>
+
+<dialog class="screen" aria-labelledby="watch-title">
+  <div class="player-bar">
+    <div><h3 id="watch-title"></h3><p></p></div>
+    <button type="button" aria-label="Close video"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  </div>
+  <video controls playsinline preload="none" aria-labelledby="watch-title"></video>
+</dialog>
 
 <section class="block wrap demo" id="features">
   <div>
@@ -121,7 +190,7 @@
   <div>
     <h2>Your <em>first time?</em></h2>
     <p>Start with Backshots Setup.exe for Windows x64.</p>
-    <a class="primary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download for Windows</a>
+    <a class="primary" href="Backshots%20Setup.exe?v=c1091646a0971d946aaa01dd71a484eef64ffbb8224f30692b6883702e768b53" download><svg><use href="#windows"/></svg>Download for Windows</a>
     <p class="meta">v0.8.0 &nbsp;·&nbsp; 2.38 MB installer</p>
   </div>
   <div class="questions">
@@ -136,7 +205,7 @@
     </details>
     <details><summary>How do I check the installer?</summary>
       <p>In PowerShell, run <code>Get-FileHash '.&#92;Backshots Setup.exe'</code> in your download folder and compare the SHA-256 hash below.</p>
-      <code class="digest">1140485366aadce740910836a98e098d3a8bd462d6e5f0f618014804b3dd04a1</code>
+      <code class="digest">c1091646a0971d946aaa01dd71a484eef64ffbb8224f30692b6883702e768b53</code>
     </details>
   </div>
 </section>

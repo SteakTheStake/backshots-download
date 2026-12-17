@@ -47,6 +47,36 @@ kbd{font:650 .86em/1.4 Inter,sans-serif;display:inline-block;padding:.04em .4em;
 .choices button{padding:.7rem 1.5rem}
 .choices button:first-child{border-color:var(--orange);color:var(--orange);background:transparent}
 .choices button:first-child:hover{background:#ff94171a}
+.reels{padding-block:clamp(2.5rem,4.5vw,4.5rem) 0}
+.reel-bar,.rail-controls,.player-bar,.rail,.clip-set{display:flex;align-items:center}
+.reel-bar{gap:1.25rem;margin-bottom:1.25rem}
+.reel-bar h2{font-size:clamp(2.2rem,3.7vw,3.8rem)}
+.reel-bar p,.player-bar p,.capacity{font-size:.92rem}
+.rail-controls{margin-left:auto;gap:.5rem}
+.rail-controls[hidden]{display:none}
+.rail-controls button,.player-bar button{display:grid;place-items:center;width:2.65rem;aspect-ratio:1;background:#1c1c1c;border:1px solid #363636;border-radius:50%}
+.rail-controls button:hover,.player-bar button:hover{color:var(--orange);border-color:currentColor}
+.rail-controls svg{width:1.1rem;stroke-width:2.35}
+.rail{--gap:clamp(.85rem,1.4vw,1.4rem);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:.5rem 0 .75rem;overflow-anchor:none}
+.rail::-webkit-scrollbar{display:none}
+.clip-set{flex:none;gap:var(--gap);padding-right:var(--gap);align-items:flex-start}
+.clip{flex:none;width:clamp(16rem,23.5vw,25rem);border-radius:7px}
+.poster{position:relative;display:block;overflow:hidden;border-radius:7px;background:#181818}
+.poster img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.poster time{font:650 .8rem/1.5 Inter,sans-serif;background:#080808e8;color:white;position:absolute;bottom:.5rem;right:.5rem;border-radius:4px;padding:.05rem .36rem;font-variant-numeric:tabular-nums}
+.play-icon{position:absolute;inset:0;margin:auto;width:2.85rem;height:2.85rem;display:grid;place-items:center;background:#080808bf;border:1px solid #ffffff88;border-radius:50%;transition:background .18s}
+.play-icon:after{content:"";border-left:.86rem solid white;border-block:.55rem solid transparent;margin-left:.2rem}
+.clip:is(:hover,:focus-visible) .play-icon{background:var(--orange);border-color:transparent}
+.clip:is(:hover,:focus-visible) strong,.capacity b{color:var(--orange)}
+.clip strong{display:block;margin-top:.75rem;font-size:1.07rem;letter-spacing:-.025em;line-height:1.35}
+.game{font-size:.9rem;color:var(--sub)}
+.capacity{margin-top:1rem;border-bottom:1px solid var(--edge);padding-bottom:clamp(2.5rem,4.5vw,4.5rem)}
+.screen{width:min(92vw,58rem);padding:0;color:inherit;background:#121212;border:1px solid #393939;border-radius:12px}
+.screen::backdrop{background:#000d}
+.player-bar{padding:1rem 1.25rem;justify-content:space-between;gap:.5rem}
+.player-bar button{flex:none}
+.screen video{display:block;width:100%;max-height:70svh;aspect-ratio:16/9;background:#000}
+body:has(dialog[open]){overflow:hidden}
 .block{padding-block:clamp(4rem,7.25vw,7rem);border-bottom:1px solid var(--edge)}
 .block .eyebrow{margin-bottom:1rem}
 .block h2+p,.block article p,.tip{margin-top:1rem}
@@ -128,7 +158,12 @@ footer a:last-child{margin-left:auto}
 @media(max-width:760px){
   .top{flex-wrap:wrap;gap:.9rem;padding:1rem 0 0}
   .brand{font-size:1.65rem}
-  nav{width:100%;order:3;gap:2rem;justify-content:center;font-size:.9rem;border-top:1px solid var(--edge);padding-block:.65rem}
+  nav{width:100%;order:3;gap:1rem;justify-content:space-between;font-size:.9rem;border-top:1px solid var(--edge);padding-block:.65rem}
+  .reel-bar{flex-wrap:wrap;gap:.55rem;margin-bottom:.65rem}
+  .reel-bar p{order:3;width:100%}
+  .rail-controls{gap:.35rem}
+  .rail-controls button{width:2.45rem}
+  .clip{width:min(77vw,20rem)}
   .secondary{font-size:.87rem;padding:.45rem .75rem;gap:.4rem}
   .hero:before{height:min(66.67vw,22rem);background-size:auto 100%;background-position:center top;mask-image:linear-gradient(180deg,black 65%,transparent 97%),linear-gradient(90deg,transparent calc(50% - 16.5rem),black calc(50% - 12rem),black calc(50% + 12rem),transparent calc(50% + 16.5rem))}
   .hero .wrap{padding-block:min(56vw,19.5rem) 2.1rem;text-align:center;justify-content:center}
@@ -170,7 +205,7 @@ footer a:last-child{margin-left:auto}
   .marks svg{display:none}
   h1{font-size:14vw}
   h2,.demo h2{font-size:2.45rem}
-  nav{gap:1.6rem}
+  nav{gap:.55rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
