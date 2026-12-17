@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Backshots saves, bookmarks and edits gameplay on Windows. Download the installer, try the replay demo and find out why it exists.">
+  <title>Backshots • Gameplay recorder for Windows</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/den.webp" as="image">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/ui.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="windows" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 4.4 10.6 3.2V11H2zm10.3-1.5L22 1.5V11h-9.7zM2 12.7h8.6v8L2 19.5zm10.3 0H22v9.8l-9.7-1.4z"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  </svg>
+  <header id="home">
+    <div class="wrap top">
+      <a class="brand" aria-label="Backshots" href="#home">Back<span>shots</span></a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a><a href="#story">The story</a><a href="#setup">Setup</a>
+      </nav>
+      <a class="secondary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download</a>
+    </div>
+  </header>
+<main>
+<section class="hero">
+  <div class="wrap"><div class="pitch">
+    <p class="eyebrow"><svg><use href="#windows"/></svg>Gameplay recorder for Windows</p>
+    <h1>Never miss the<br><em>money shot.</em></h1>
+    <p>Hit <kbd>F8</kbd> to save the last 30 seconds of gameplay. Trim the evidence, fix the audio and send the clip to your friends.</p>
+    <a class="primary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download for Windows</a>
+    <p class="meta">v0.8.0 &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; 2.38 MB installer</p>
+  </div></div>
+</section>
+
+<aside class="age" hidden>
+  <div class="wrap">
+    <span class="stamp" aria-hidden="true">18+</span>
+    <div><h3>Are you over 18?</h3><p>Frames per second, obviously.</p></div>
+    <div class="choices"><button>Yes, easily</button><button>No, it’s a laptop</button></div>
+  </div>
+</aside>
+
+<section class="block wrap demo" id="features">
+  <div>
+    <p class="eyebrow">Automatic bookmarks</p>
+    <h2>Skip to the <em>good part.</em></h2>
+    <p>Backshots marks kills, wins and other events in supported games. Pick a bookmark to start watching 10 seconds before it happened.</p>
+    <p class="tip">Try a bookmark in this example.</p>
+  </div>
+  <figure data-frame="0">
+    <div class="scene" role="img" aria-label="Illustrated example of a rooftop firefight at sunset">
+      <span>Replay demo</span>
+    </div>
+    <div class="strip" aria-hidden="true"><span></span><i></i><i></i><i></i></div>
+    <div class="marks" role="group" aria-label="Example bookmarks">
+      <button aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Marked <time>00:12</time></button>
+      <button aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>Kill <time>00:22</time></button>
+      <button aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 6 5 4 5-7 5 7 5-4-3 12H5zM5 21h14"/></svg>Win <time>00:29</time></button>
+    </div>
+    <figcaption aria-live="polite">Replay starts at <b>00:02</b> of 00:30</figcaption>
+  </figure>
+</section>
+
+<section class="block wrap tools">
+  <h2>What else does it <em>do?</em></h2>
+  <div class="grid">
+    <article>
+      <svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7M12 8v5l3 2"/></svg>
+      <h3>Save the whole streak</h3>
+      <p>Choose 10 to 180 seconds of replay. Merge overlapping saves into one clip, or press <kbd>F10</kbd> to record a whole session.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v18l-7-5-7 5zM9 9h6m-3-3v6"/></svg>
+      <h3>Mark it yourself</h3>
+      <p>Press <kbd>F9</kbd> to flag your own moment. Save the replay with <kbd>F8</kbd> and your bookmark stays with it.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-16v20m4-15v10m4-13v16m4-11v6"/></svg>
+      <h3>Mute the group chat</h3>
+      <p>Mix your game, mic and Discord separately after recording. Automatic mic gain and noise suppression start on.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 13 13M8 16 21 3"/></svg>
+      <h3>Cut the awkward bits</h3>
+      <p>Split footage, change speed, add captions and toggle your webcam layer in Clip Studio. Export wide, square or vertical.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18m-18 6h18M8 4v16m8-16v16"/></svg>
+      <h3>Keep it local</h3>
+      <p>Find MP4s in Videos&#92;Backshots. Search by game, archive favorites, undo deletes for 24 hours or share through a configured uploader.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/><circle cx="12" cy="12" r="4"/></svg>
+      <h3>Take a quick shot</h3>
+      <p>Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>. Drag a region or click for the whole monitor. With ShareX uploads enabled, the link lands on your clipboard.</p>
+    </article>
+  </div>
+</section>
+
+<section class="block wrap story" id="story">
+  <article>
+    <p class="eyebrow">The story</p>
+    <h2>Why <em>Backshots?</em></h2>
+    <p>I tried Medal.tv, Overwolf and a bunch of other clipping tools. I wasn’t happy with how they ran or how they made money, so I built my own.</p>
+    <p>I wanted to be able to mash save four times in one fight and come away with one clip worth sending. Naturally, I gave it a name you can comfortably say in front of your family.</p>
+  </article>
+  <article>
+    <p class="eyebrow"><svg><use href="#code"/></svg>Built in Codex</p>
+    <h2>100% <em>Vibe Coded</em></h2>
+    <p>I described what I wanted, tried the builds and kept asking for changes. These are the models I used most.</p>
+    <ul class="models"><li>GPT-6.2 Astra</li><li>GPT-6.2 Sol</li><li>GPT-6.3 Astra</li></ul>
+  </article>
+</section>
+
+<section class="block wrap setup" id="setup">
+  <div>
+    <h2>Your <em>first time?</em></h2>
+    <p>Start with Backshots Setup.exe for Windows x64.</p>
+    <a class="primary" href="Backshots%20Setup.exe" download><svg><use href="#windows"/></svg>Download for Windows</a>
+    <p class="meta">v0.8.0 &nbsp;·&nbsp; 2.38 MB installer</p>
+  </div>
+  <div class="questions">
+    <details open><summary>How do I save my first clip?</summary>
+      <p>Setup checks for OBS and FFmpeg and downloads missing components. Open Backshots, launch a supported game and wait for “Buffer ready.” Press F8 after the action and open Library to review it. Your microphone starts on. Camera and desktop fallback start off.</p>
+    </details>
+    <details><summary>Which games get automatic bookmarks?</summary>
+      <p>New profiles enable event bookmarks in Fortnite, Rainbow Six Siege, Battlefield 6 and THE FINALS. Detection uses local Windows text recognition with an English HUD and can miss events. League of Legends uses local live game data. You can also enable automatic match capture per game.</p>
+    </details>
+    <details><summary>Does ShareX need to stay open?</summary>
+      <p>Open Backshots once to register the screenshot shortcut. After that, Ctrl + Alt + S works even with both apps closed. Enable “Upload image to host” in ShareX to use your saved destination. With uploads off, you get the image instead. If an upload fails, the PNG stays on disk.</p>
+    </details>
+    <details><summary>How do I check the installer?</summary>
+      <p>In PowerShell, run <code>Get-FileHash '.&#92;Backshots Setup.exe'</code> in your download folder and compare the SHA-256 hash below.</p>
+      <code class="digest">1140485366aadce740910836a98e098d3a8bd462d6e5f0f618014804b3dd04a1</code>
+    </details>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <a href="#home" class="brand" aria-label="Backshots home">Back<span>shots</span></a>
+  <span>© 2026 Backshots</span>
+  <a href="assets/fonts.txt">Font licenses</a>
+</div></footer>
+</body>
+</html>
