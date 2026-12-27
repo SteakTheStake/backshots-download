@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#101214">
   <meta name="description" content="Backshots saves, bookmarks and edits gameplay on Windows. Download the installer, try the replay demo and find out why it exists.">
   <title>Backshots • Gameplay recorder for Windows</title>
-  <link rel="icon" href="assets/logo.svg">
+  <link rel="icon" href="assets/logo.svg?v=7dd7aaea0ecb4cb97405c09c2f9323540247d9b43b715f5bd873423a447f1376">
   <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/den.webp" as="image">
-  <link rel="stylesheet" href="assets/site.css?v=4936a16c6388e8c2f1163be75dea208a2306e632e58ebf388b089bcb4787c92e">
-  <script src="assets/ui.js?v=9c0ccdfa537d1036c03ed3aa20287565139670fa51a9975bea1ac68d00bf2463" defer></script>
+  <link rel="preload" href="assets/den.webp?v=5f8e4f9c39fda0fe802a80151cc94f7b46ba98a0fc396b31eb1059643d3695a9" as="image">
+  <link rel="stylesheet" href="assets/site.css?v=2b2c8c686875837c6d70b1200c0020a375f26b6e354ee0910f1c455f972a1395">
+  <script src="assets/ui.js?v=77f1d5b177fe8d240e3f82c112bd53e86ef007cfe1e9ded7d9504f77a15866cd" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -19,49 +19,47 @@
   </svg>
   <header id="home">
     <div class="wrap top">
-      <a class="brand" aria-label="Backshots" href="#home">Back<span>shots</span></a>
-      <nav aria-label="Main">
-        <a href="#clips">Clips</a><a href="#features">Features</a><a href="#story">The story</a><a href="#setup">Setup</a>
+      <a class="brand" aria-label="Backshots" href="#home"><img src="assets/logo.svg?v=7dd7aaea0ecb4cb97405c09c2f9323540247d9b43b715f5bd873423a447f1376" alt="" width="42" height="42"><span>Backshots</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#clips">Clips</a><a href="#features">Features</a><a href="#story">Our story</a><a href="#setup">Setup &amp; FAQ</a>
       </nav>
       <div class="top-actions">
         <a class="secondary coffee" href="https://buymeacoffee.com/gabecorr256" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee to support the Backshots developer (opens in a new tab)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zm14 1h2a3 3 0 0 1 0 6h-2M6 2v3m4-3v3m4-3v3"/></svg>
           Buy me a coffee
         </a>
-        <a class="secondary download" href="Backshots%20Setup.exe?v=c43144d01fc89b69c288fc511397b2cd6a1f80e45e18d068ddc0e1c9cd6f419e" download><svg><use href="#windows"/></svg>Download</a>
+        <a class="secondary download" href="Backshots%20Setup.exe?v=e4a2df68a32432ad93772377d995942ccde513bce490a652052c0c01dfa35238" download><svg><use href="#windows"/></svg>Download</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" hidden><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
       </div>
     </div>
   </header>
 <main>
-<section class="hero">
-  <div class="wrap"><div class="pitch">
-    <p class="eyebrow"><svg><use href="#windows"/></svg>Gameplay recorder for Windows</p>
-    <h1>Never miss the<br><em>money shot.</em></h1>
-    <p>Hit <kbd>F8</kbd> to save the last 30 seconds of gameplay. Trim the evidence, fix the audio and send the clip to your friends.</p>
-    <a class="primary" href="Backshots%20Setup.exe?v=c43144d01fc89b69c288fc511397b2cd6a1f80e45e18d068ddc0e1c9cd6f419e" download><svg><use href="#windows"/></svg>Download for Windows</a>
-    <p class="meta">v0.9.0 &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; 2.42 MB installer</p>
-  </div></div>
-</section>
-
-<aside class="age" hidden>
+<section class="hero" aria-labelledby="headline">
+  <img class="cover" src="assets/den.webp?v=5f8e4f9c39fda0fe802a80151cc94f7b46ba98a0fc396b31eb1059643d3695a9" width="1942" height="809" fetchpriority="high" alt="">
   <div class="wrap">
-    <span class="stamp" aria-hidden="true">18+</span>
-    <div><h3>Are you over 18?</h3><p>Frames per second, obviously.</p></div>
-    <div class="choices"><button>Yes, easily</button><button>No, it’s a laptop</button></div>
+    <div class="pitch">
+      <p class="eyebrow">Gameplay recorder for Windows</p>
+      <h1 id="headline">Clip it.<br><em>Run it back.</em></h1>
+      <p class="intro">Press <kbd>F8</kbd> to save the last 30 seconds of gameplay. Trim the clip, mix your audio and share the replay.</p>
+      <div class="actions">
+        <a class="primary" href="Backshots%20Setup.exe?v=e4a2df68a32432ad93772377d995942ccde513bce490a652052c0c01dfa35238" download><svg><use href="#windows"/></svg>Download for Windows</a>
+        <a class="watch" href="#clips"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" stroke="none" fill="currentColor"/></svg>Watch clips</a>
+      </div>
+      <p class="meta">Windows x64 <span>v0.10.0</span><span>2.79 MB installer</span></p>
+    </div>
   </div>
-</aside>
-
+</section>
 <section class="reels" id="clips" aria-labelledby="reel-title">
   <div class="wrap reel-bar">
-    <h2 id="reel-title"><em>Hot</em> clips</h2>
-    <p>8 animated previews &nbsp;·&nbsp; 8 games</p>
+    <h2 id="reel-title">Featured <em>clips</em></h2>
+    <p>8 animated previews</p>
     <div class="rail-controls" hidden>
       <button type="button" class="rail-back" aria-label="Previous clip"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></svg></button>
       <button type="button" class="rail-toggle" aria-label="Pause scrolling"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
       <button type="button" class="rail-next" aria-label="Next clip"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
     </div>
   </div>
-  <div class="rail"><div class="clip-set"><a class="clip" href="assets/pump.mp4" aria-label="Play Double Pump Action, Fortnite, 6 seconds">
+  <div class="wrap rail-window"><div class="rail"><div class="clip-set"><a class="clip" href="assets/pump.mp4" aria-label="Play Double Pump Action, Fortnite, 6 seconds">
     <span class="poster"><img src="assets/pump.webp" width="512" height="288" loading="lazy" alt="">
       <span class="play-icon" aria-hidden="true"></span><time datetime="PT6S">0:06</time>
     </span>
@@ -108,8 +106,8 @@
       <span class="play-icon" aria-hidden="true"></span><time datetime="PT7S">0:07</time>
     </span>
     <strong>Smokes With Benefits</strong><span class="game">Counter-Strike 2</span>
-  </a></div></div>
-  <p class="wrap capacity"><b>How many can you fit?</b> The default 50 GB holds about 500 clips at 100 MB each.</p>
+  </a></div></div></div>
+
 </section>
 
 <dialog class="screen" aria-labelledby="watch-title">
@@ -123,7 +121,7 @@
 <section class="block wrap demo" id="features">
   <div>
     <p class="eyebrow">Automatic bookmarks</p>
-    <h2>Skip to the <em>good part.</em></h2>
+    <h2>Skip to the<br><em>good part.</em></h2>
     <p>Turn on game event bookmarks to mark kills, wins and other events in supported games. Pick a bookmark to start watching 10 seconds before it happened.</p>
     <p class="tip">Try a bookmark in this example.</p>
   </div>
@@ -142,12 +140,12 @@
 </section>
 
 <section class="block wrap tools">
-  <h2>What else does it <em>do?</em></h2>
+  <h2>From capture <em>to cut.</em></h2>
   <div class="grid">
     <article>
       <svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7M12 8v5l3 2"/></svg>
       <h3>Save the whole streak</h3>
-      <p>Choose 10 to 180 seconds of replay. Merge overlapping saves into one clip, or press <kbd>F10</kbd> to record a whole session.</p>
+      <p>Choose 10 to 180 seconds of replay. Backshots joins compatible replays without re-encoding the video. Press <kbd>F10</kbd> to record a whole session.</p>
     </article>
     <article>
       <svg viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v18l-7-5-7 5zM9 9h6m-3-3v6"/></svg>
@@ -192,16 +190,27 @@
   </article>
 </section>
 
+<aside class="age" hidden>
+  <div class="wrap">
+    <span class="stamp" aria-hidden="true">18+</span>
+    <div><h3>Are you over 18?</h3><p>Frames per second, obviously.</p></div>
+    <div class="choices"><button>Yes, easily</button><button>No, it’s a laptop</button></div>
+  </div>
+</aside>
+
 <section class="block wrap setup" id="setup">
   <div>
-    <h2>Your <em>first time?</em></h2>
+    <h2>Get <em>started.</em></h2>
     <p>Start with Backshots Setup.exe for Windows x64.</p>
-    <a class="primary" href="Backshots%20Setup.exe?v=c43144d01fc89b69c288fc511397b2cd6a1f80e45e18d068ddc0e1c9cd6f419e" download><svg><use href="#windows"/></svg>Download for Windows</a>
-    <p class="meta">v0.9.0 &nbsp;·&nbsp; 2.42 MB installer</p>
+    <a class="primary" href="Backshots%20Setup.exe?v=e4a2df68a32432ad93772377d995942ccde513bce490a652052c0c01dfa35238" download><svg><use href="#windows"/></svg>Download for Windows</a>
+    <p class="meta">v0.10.0 &nbsp;·&nbsp; 2.79 MB installer</p>
   </div>
   <div class="questions">
     <details open><summary>How do I save my first clip?</summary>
       <p>Setup checks for OBS and FFmpeg and downloads missing components. Open Backshots, launch a supported game and wait for “Buffer ready.” Press F8 after the action and open Library to review it. Your microphone starts on. Camera and desktop fallback start off.</p>
+    </details>
+    <details><summary>How much space do clips use?</summary>
+      <p>The default 50 GB budget holds about 500 clips at 100 MB each. Longer recordings and higher bitrates use more space. You can change the limit in Settings.</p>
     </details>
     <details><summary>How does Backshots update?</summary>
       <p>Install version 0.9.0 or later once. Backshots checks GitHub Pages for signed releases when no game or capture is active. Leave Backshots running in the tray to install a verified update automatically. You can check for updates or turn them off in Settings → General.</p>
@@ -217,14 +226,15 @@
     </details>
     <details><summary>How do I check the installer?</summary>
       <p>In PowerShell, run <code>Get-FileHash '.&#92;Backshots Setup.exe'</code> in your download folder and compare the SHA-256 hash below.</p>
-      <code class="digest">c43144d01fc89b69c288fc511397b2cd6a1f80e45e18d068ddc0e1c9cd6f419e</code>
+      <code class="digest">e4a2df68a32432ad93772377d995942ccde513bce490a652052c0c01dfa35238</code>
     </details>
   </div>
 </section>
 </main>
 <footer><div class="wrap">
-  <a href="#home" class="brand" aria-label="Backshots home">Back<span>shots</span></a>
+  <a href="#home" class="brand" aria-label="Backshots home"><img src="assets/logo.svg?v=7dd7aaea0ecb4cb97405c09c2f9323540247d9b43b715f5bd873423a447f1376" alt="" width="42" height="42"><span>Backshots</span></a>
   <span>© 2026 Backshots</span>
+  <a href="https://buymeacoffee.com/gabecorr256" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
   <a href="assets/fonts.txt">Font licenses</a>
 </div></footer>
 </body>
